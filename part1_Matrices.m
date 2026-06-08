@@ -22,3 +22,6 @@ determinent = det(A)
 submatrix =  A(1:4,1:4);
 
 display(submatrix);
+
+
+end
